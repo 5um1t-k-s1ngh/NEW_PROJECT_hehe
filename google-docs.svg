@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Google Docs Voice Typing">
+  <rect width="64" height="64" rx="16" fill="#F8FAFC"/>
+  <path d="M18 8h21l11 11v37H18z" fill="#4285F4"/>
+  <path d="M39 8v12h11" fill="#AECBFA"/>
+  <path d="M25 30h18M25 37h18M25 44h13" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="48" cy="48" r="10" fill="#06B6D4"/>
+  <path d="M48 43v6m-3-2a3 3 0 0 0 6 0m-3 3v2" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+</svg>

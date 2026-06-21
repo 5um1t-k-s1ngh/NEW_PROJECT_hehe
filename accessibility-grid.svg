@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Abstract accessibility technology pattern">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3B82F6" stop-opacity=".25"/><stop offset="1" stop-color="#06B6D4" stop-opacity=".08"/></linearGradient>
+    <pattern id="p" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0v48" fill="none" stroke="#94A3B8" stroke-opacity=".08"/></pattern>
+  </defs>
+  <rect width="1200" height="600" fill="#0B0F19"/>
+  <rect width="1200" height="600" fill="url(#p)"/>
+  <circle cx="250" cy="120" r="240" fill="url(#g)"/><circle cx="950" cy="500" r="300" fill="url(#g)"/>
+</svg>
